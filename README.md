@@ -19,9 +19,9 @@ Profesora e investigadora en didáctica de la computación. Doctoranda en la Uni
 
 **2°C 2021 – presente** | Profesora adjunta regular concursada
 **Universidad Pedagógica Nacional (UNIPE)**
-Materias: Programación 2, Teoría de la Computación, Didáctica de la Programación 1
+Materias: Programación 1, Programación 2, Teoría de la Computación, Didáctica de la Programación 1
 Tareas: Armado completo, dictado, corrección
-**Cuatrimestres dictados (sin contar 1C2026): 9**
+**Cuatrimestres dictados (hasta 1C2026 inclusive): 10**
 
 ### Profesora visitante en Universidad Internacional
 
@@ -44,10 +44,10 @@ Tareas: Armado completo, dictado, corrección
 | 1C2022 – 2C2022 | Docente asistente interina | UTDT | Tecnologías Digitales 3 (grado) |
 | 4° bimestre 2022 | Docente asistente interina | UTDT | Sistemas de Información y Tecnología (posgrado) |
 | 2C2020 – 1C2021 | JTP interina | UNIPE | Programación 1 (armado completo) |
-| 2018 | Ayudante de Primera regular | FCEyN – UBA | Ingeniería de Software 2 |
+| 2018 – 2019 | Ayudante de Primera regular | FCEyN – UBA | Ingeniería de Software 2 |
 | 2C2015, 1C2016, 1C2017 | Docente Asistente interina | UNGS | Especificación de Software / Laboratorio Construcción de Software 1 |
 
-**Cuatrimestres acumulados:** JTP UNacional: 7 | JTP UPrivada: 2.5 | Ayud. 1° UNacional: 7
+**Cuatrimestres acumulados:** JTP UNacional: 7 | JTP UPrivada: 2.5 | Ayud. 1° UNacional: 9
 
 ### Auxiliar no graduada
 
@@ -98,11 +98,11 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 - Talleres ACAP – UNIPE – 1 taller en 1 colegio, 30 estudiantes (Mayo, Septiembre, Octubre 2026)
 
 #### 2025
-- [Relatos de Clase - 12 Semana UniPe Virtual - Inteligencia Artificial Generativa. Relato de una experiencia sobre lectura distante](https://www.youtube.com/watch?v=39_x1TRBLVk)
+- [Relatos de Clase - 12 Semana UniPe Virtual - Inteligencia Artificial Generativa. Relato de una experiencia sobre lectura distante](https://www.youtube.com/watch?v=NRlPbY4eYho)
+- [Taller virtual – 12 Semana Unipe Virtual – "Aceptación y apropiación del entorno AelE por parte de docentes en formación"](https://www.youtube.com/watch?v=39_x1TRBLVk) (con Fernández Florio y Ojeda)
 - Talleres ACAP – UNIPE – 2 talleres en 5 colegios, 60 estudiantes
 
 #### 2024
-- [Taller virtual – 11 Semana Unipe Virtual – "Aceptación y apropiación del entorno AeIe"](https://www.youtube.com/watch?v=39_x1TRBLVk)
 - Taller – Semana de la Enseñanza de las Cs – FCEN-UBA – "¿Qué sabemos sobre IA y cómo integrarla al aula?" (con Echeveste)
 - Charla – Semana de las Cs de la Computación – FCEN-UBA – "Cazadores de mitos" (con Schinca)
 - [Taller virtual – 10 Semana Unipe Virtual – "Análisis crítico de Plataformas Educativas"](https://www.youtube.com/watch?v=A_eyGpmELE4)
@@ -140,9 +140,10 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 
 **Revistas:**
 - **2026** – Brassesco y Schapachnik. "Operational definitions of abstractions in psychologist, teachers and computer scientists: an empirical study" – IEEE Transactions on Education *(en revisión)*
-- **2026** – Brassesco y Echeveste. "Teachers’ Proposals on Gender Bias on AI" – Gender, Work & Organization (Wiley) *(en revisión)*
-- **2026** – Echeveste y Brassesco. "Pensar críticamente la inteligencia artificial en la escuela" – EDUTEC *(aceptado)*
-- **2024** – Brassesco y Schapachnik. "Abstracción en psicología y ciencias de la computación" – Acta Psiquiátrica y Psicológica de América Latina
+- **2026** – Echeveste y Brassesco. "Teachers’ Proposals on Gender Bias on AI" – Gender, Work & Organization (Wiley) *(en revisión)*
+- **2026** – Brassesco, Schinca y Schapachnik. "Would ChatGPT outperform your outstanding performance? Overestimation of LLMs’ capabilities in a standardized abstract reasoning test in Argentina and China" – Cognitive Science (Wiley) *(en revisión)*
+- **2026** – Echeveste y Brassesco. "Pensar críticamente la inteligencia artificial en la escuela: un estudio de caso desde una perspectiva de género" – Edutec, Revista Electrónica de Tecnología Educativa, (96), Art. 2. [https://doi.org/10.21556/edutec.2026.96.4777](https://doi.org/10.21556/edutec.2026.96.4777)
+- **2023** – Brassesco y Schapachnik. "Abstracción en psicología y ciencias de la computación: en concreto, distintas" – Acta Psiquiátrica y Psicológica de América Latina, 69(4), 243-257
 
 **Ponencias y paneles en jornadas y congresos:**
 - **2026** – Expositora en Mesa Panel: "Sistemas de inteligencia artificial generativa y educación formal. Tensiones, transformaciones y permanencias en el trabajo docente" – VI Jornadas de Tecnologías Digitales, Capitalismo y Sociedad (e-TCS, CCTS-UMAI, CONICET)
@@ -151,12 +152,15 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 
 ### Evaluación científica
 
+- **2024, 2025 y 2026** – Miembro del comité de programa – Simposio Argentino de Educación en Informática (SAEI), JAIIO
+- **2023, 2024 y 2025** – Miembro del comité de programa – JADICC
 - **2026** – Evaluadora de trabajos científicos – Jornadas Argentinas de Didáctica de las Ciencias de la Computación (JADICC 2026 – FCyT-UADER)
 
 ### Proyectos de investigación
 
 - **2025 – 2026** – UNIPE – Inteligencia Artificial Generativa: Mapeo de evidencias sobre prácticas educativas en el Profesorado de Informática UNIPE (integrante)
-- **2025** – Proyecto FORMAR – Prácticas educativas y alfabetización crítica (integrante)
+- **2025** – PIDTA (SECyT Córdoba) – Prácticas educativas y alfabetización crítica en computación y ciencias básicas (integrante)
+- **2023** – Proyecto FORMAR (SECyT) – Experiencias de enseñanza y aprendizaje de las Ciencias de la Computación en espacios educativos (integrante)
 - **2018 – 2023** – UBACyT – Didáctica escolar de las Cs de la Computación (integrante)
 
 ### Estancias de investigación
@@ -181,11 +185,11 @@ Director: Nicolás D'Ippolito
 
 ### Doctorado en curso
 
-- **Desde mayo 2019** – Doctorado en Ciencias de la Computación – UBA
+- Doctorado en Ciencias de la Computación – UBA
 - Director: Fernando Schapachnik
-- Tema: Capacidad de Abstracción al enseñar y aprender a programar
+- Tesis: "Estudios sobre abstracción e inteligencia en ciencias de la computación"
 - Plan doctoral completo: 21.5 pts
-- **Estimado de finalización: Diciembre 2026**
+- **Estado: borrador de tesis enviado y jurados solicitados. Defensa estimada: abril de 2027**
 
 ### Becas y distinciones
 
@@ -193,9 +197,9 @@ Director: Nicolás D'Ippolito
 
 ### Idiomas
 
-- **Inglés** – Avanzado. Certificación Cambridge FCE (2003)
+- **Inglés** – B2. Certificación Cambridge FCE (2003)
 - **Italiano** – Intermedio. Certificación Istituto Italiano di Cultura Buenos Aires (2002)
-- **Chino** – Inicial. Certificación nivel 2 – Laboratorio de Idiomas UBA (2025)
+- **Chino** – Nivel 4 – Laboratorio de Idiomas UBA (2C2026)
 
 ---
 
@@ -240,4 +244,4 @@ Software libre y accesible: [https://gdeldago.github.io/zamba/zamba.html](https:
 
 
 **María Virginia Brassesco**
-16 de Noviembre de 2026
+28 de Diciembre de 2026
