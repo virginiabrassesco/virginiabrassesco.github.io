@@ -207,10 +207,11 @@ Director: Nicolás D'Ippolito
 
 | Período | Cargo | Institución |
 |---------|-------|-------------|
+| 2026 – presente | Consejera Superior | UNIPE |
 | 2025 – presente | Representante docente en consejo académico (modernización CONEAU) | UNIPE |
 | 2024 – presente | A cargo del programa +Acompañamiento (finalización de carrera) | UBA |
 | 2024 – 2026 | Consejera Graduada – Consejo interno ICC | CONICET-UBA |
-| 2022 – presente | Consejera departamental Docente | UNIPE |
+| 2022 – Nov 2026 | Consejera departamental Docente | UNIPE |
 | 2020 – 2024 | Consejera Graduada Suplente | FCEyN – UBA |
 
 ### Organización de conferencias
