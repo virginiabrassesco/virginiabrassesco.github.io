@@ -117,7 +117,9 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 - Open Day GTIIT (China) – armado de juegos didácticos de computación
 
 #### 2020
-- Creadora de contenidos – Seguimos Educando – EducAr (Ministerio de Educación) – Guiones y cuadernillos de Cs de la Computación para secundaria. Programas en Canal Encuentro y radio en Cadena Nacional.
+- Creadora de contenidos – Seguimos Educando – EducAr (Ministerio de Educación) – Guiones y cuadernillos de Cs de la Computación para secundaria. Programas en Canal Encuentro y radio en Cadena Nacional. [Nota del Departamento de Computación](https://www.dc.uba.ar/seguimos-educando-la-computacion-en-cada-escuela-y-hogar/)
+  - TV: [¿Qué es y qué no es una computadora?](https://www.youtube.com/watch?v=SLuQZz-QU_0) · [¿Por dónde viajan los WhatsApp?](https://www.youtube.com/watch?v=JQ-1rXLDTS0) · [¿Existe la mejor computadora?](https://youtu.be/xT-DecHRQ7Y) · [¿Qué es "la burbuja"?](https://www.youtube.com/watch?v=F37s1NDM0_c) · [Lista completa](https://www.youtube.com/playlist?list=PLAnnfPQP-FXj4T3COxKUwayGEX-kTcZFU)
+  - Radio Nacional: [La computadora](http://www.radionacional.com.ar/clase-lunes-7-septiembre/) (7 de septiembre de 2020, Ciclo Orientado)
 
 #### 2019
 - Expositor – Ciencia Paliza 2 – Parque Rivadavia
@@ -131,6 +133,7 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 #### 2017
 - Responsable de stand – "Computación sin Computadoras" – Semana de la Computación UBA
 - Responsable de stand – Feria del Libro (Zona Explora)
+- Expositora – "Los secretos científicos detrás de los superpoderes" – C3, Centro Cultural de la Ciencia (actividad para chicos)
 
 ---
 
@@ -148,30 +151,49 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 **Ponencias y paneles en jornadas y congresos:**
 - **2026** – Expositora en Mesa Panel: "Sistemas de inteligencia artificial generativa y educación formal. Tensiones, transformaciones y permanencias en el trabajo docente" – VI Jornadas de Tecnologías Digitales, Capitalismo y Sociedad (e-TCS, CCTS-UMAI, CONICET)
 - **2026** – Panelista – Conversatorio "Más allá de la herramienta: alfabetización en Inteligencia Artificial desde una pedagogía crítica, ética y situada" (con Echeveste y otros/as) – Jornadas Argentinas de Didáctica de las Ciencias de la Computación (JADICC 2026 – FCyT-UADER), 30 de octubre
-- **2023–2025** – Actas de conferencias (5 trabajos): JAIIO (SADIO), JADICC
+
+**Trabajos en actas de conferencias:**
+- **2025** – Brassesco, Fernández y Ojeda. "Aceptación y apropiación del entorno AelE por parte de docentes en formación" – JAIIO, Jornadas Argentinas de Informática, 11(8), 312-325. [Leer](https://revistas.unlp.edu.ar/JAIIO/article/view/19969)
+- **2024** – Brassesco y Hoffmann. "Generando puentes entre estudiantes chinos y docentes internacionales mediante cuestionarios autoevaluables" – SAEI, 53 JAIIO, 10(8). [Leer](https://sedici.unlp.edu.ar/handle/10915/178805)
+- **2024** – Brassesco y Schapachnik. "Abstracción en psicología y ciencias de la computación: en concreto, distintas" (resumen) – SAEI, 53 JAIIO
+- **2023** – Brassesco. "Introducción a la didáctica de la programación para un profesorado universitario en Informática" – SAEI, 52 JAIIO, 9(9), 234-246. [Leer](https://revistas.unlp.edu.ar/JAIIO/article/view/18053/17721)
+- **2023** – Bordignon, Sagol, Kullock y Brassesco. "Formar profesores en Ciencias de la Computación para la educación obligatoria. Un aporte y un desafío desde la universidad" – JADICC 2023
+- **2023** – Echeveste, Cruz, Coirini y Brassesco. "Propuestas de modelización y reflexiones sobre la perspectiva de género en clases de matemática" (resumen) – VI Congreso Nacional de Problemáticas Sociales Contemporáneas, FHUC-UNL
+
+**Pósters con referato:**
+- **2021** – Del Dago, Brassesco y Urso. "Zamba: una plataforma de aprendizaje como soporte a conceptos computacionales" – JADICC 2021. [Ver pósters](https://jadicc.program.ar/posters-2021/)
+- **2019** – "Formación docente complementaria para la implementación de La Programación y su Didáctica" – JADIPRO 2019, Córdoba. [Leer](https://jadipro.unc.edu.ar/wp-content/blogs.dir/34/files/sites/34/2019/07/JADIPRO2019_paper_54.pdf)
+- **2018** – "La programación y su didáctica como parte de la formación docente en ciencia y tecnología" – JADIPRO 2018, Quilmes
+
+**Capítulos de libro:**
+- **2016** – Baeza y Brassesco. "Revisión Triangular de Documentos" – En *Herramientas Ágiles*, págs. 58-66. ISBN 9781680861907. [Leer](https://nicopaez.gitbook.io/libroagileaoc2016/10_revision)
 
 ### Evaluación científica
 
 - **2024, 2025 y 2026** – Miembro del comité de programa – Simposio Argentino de Educación en Informática (SAEI), JAIIO
 - **2023, 2024 y 2025** – Miembro del comité de programa – JADICC
 - **2026** – Evaluadora de trabajos científicos – Jornadas Argentinas de Didáctica de las Ciencias de la Computación (JADICC 2026 – FCyT-UADER)
+- **2019** – Miembro del comité académico – JADIPRO 2019 (UNC)
 
 ### Proyectos de investigación
 
-- **2025 – 2026** – UNIPE – Inteligencia Artificial Generativa: Mapeo de evidencias sobre prácticas educativas en el Profesorado de Informática UNIPE (integrante)
+- **2025 – 2026** – UNIPE – Inteligencia Artificial Generativa: Mapeo de evidencias sobre prácticas educativas en el Profesorado de Informática UNIPE (integrante; director: Fernando Bordignon)
 - **2025** – PIDTA (SECyT Córdoba) – Prácticas educativas y alfabetización crítica en computación y ciencias básicas (integrante)
 - **2023** – Proyecto FORMAR (SECyT) – Experiencias de enseñanza y aprendizaje de las Ciencias de la Computación en espacios educativos (integrante)
-- **2018 – 2023** – UBACyT – Didáctica escolar de las Cs de la Computación (integrante)
+- **2018 – 2023** – UBACyT 20020170100172BA – Didáctica escolar de las Cs de la Computación (integrante; director: Fernando Schapachnik)
+- **2018 – 2023** – PICT-2018-03145 – Didáctica escolar de las Ciencias de la Computación (integrante; director: Fernando Schapachnik)
+- **2018** – Estudio comparativo de dos propuestas didácticas para enseñar programación en 5.º grado de primaria – Departamento de Computación, FCEN-UBA (docente de aula y análisis pre y post test)
 
 ### Estancias de investigación
 
 - **2023** (1 mes) – Universidad Politécnica de Catalunya (UPC), España
 - **2022** (1 semana) – Universidad de Córdoba, Argentina
+- **2016** (agosto a diciembre) – National Institute of Informatics (NII), Japón. Pasantía en síntesis concurrente de controladores, con Kenji Tei
 
-### Dirección de tesis
+### Dirección y codirección de tesis
 
 - **2025** – Diego Raffo. "Proceso de Desarrollo de una Herramienta para Evaluar Competencias Digitales"
-- **2024** – María Gabriela Croce. "Requerimientos No Funcionales en Ingeniería de Software"
+- **2024** – María Gabriela Croce. "Requerimientos No Funcionales en Ingeniería de Software" (codirectora)
 
 ---
 
@@ -216,9 +238,12 @@ Director: Nicolás D'Ippolito
 
 ### Organización de conferencias
 
-- **2022 y 2021** – Organizadora – FemIT Conf (coordinación general)
+- **2022 y 2021** – Organizadora – FemIT Conf (coordinación general). En 2021, también comité científico
 - **2021** – Organizadora – Road to Latinity (2do Webinar Series)
 - **2020** – Organizadora y anfitriona – Road to Latinity (1er Webinar Series)
+- **2019** – Miembro del comité organizador – JADIPRO 2019 (Córdoba)
+- **2017** – Estudiante voluntaria – 39th ACM/IEEE International Conference on Software Engineering (ICSE), Buenos Aires
+- **2007** – Organizadora general – Smalltalks 2007
 
 ---
 
@@ -245,4 +270,4 @@ Software libre y accesible: [https://informatica.unipe.edu.ar/recursos/zamba/](h
 
 
 **María Virginia Brassesco**
-28 de Diciembre de 2026
+31 de Diciembre de 2026

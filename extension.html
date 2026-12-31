@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Charlas y divulgación | Virginia Brassesco</title>
+  <meta name="description" content="Talleres, charlas, televisión y radio. Los videos se pueden ver acá mismo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="p-extension">
+  <header class="cabecera">
+    <div class="ancho">
+      <nav aria-label="Secciones">
+        <a href="index.html">Inicio</a>
+        <a href="docencia.html">Docencia</a>
+        <a href="investigacion.html">Investigación</a>
+        <a href="extension.html" aria-current=page>Charlas y divulgación</a>
+        <a href="trayectoria.html">Trayectoria</a>
+        <a href="cv.html">CV completo</a>
+      </nav>
+      <h1>Charlas y divulgación</h1>
+      <p>Talleres, charlas, televisión y radio. Los videos se pueden ver acá mismo.</p>
+    </div>
+  </header>
+  <main class="ancho">
+    <form id="filtros" hidden>
+      <div class="campo"><label for="q">Buscar en esta página</label><input type="search" id="q"></div>
+      <div class="campo"><label for="anio">Año</label><select id="anio"><option value="">Todos</option></select></div>
+      <label class="casilla"><input type="checkbox"> Solo con enlace</label>
+      <button type="button" hidden>Quitar filtros</button>
+      <p role="status"></p>
+    </form>
+    <nav id="indice" aria-label="En esta página"></nav>
+    <!-- El contenido sale de README.md, secciones 2 -->
+    <div id="contenido" data-secciones="2">
+      <noscript><p>Para ver esta sección hace falta JavaScript. También podés leer el <a href="https://github.com/virginiabrassesco/virginiabrassesco.github.io#readme">CV completo en GitHub</a>.</p></noscript>
+    </div>
+  </main>
+  <script src="cv.js"></script>
+</body>
+</html>
