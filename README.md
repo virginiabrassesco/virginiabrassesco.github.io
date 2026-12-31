@@ -180,7 +180,7 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 ### Títulos
 
 - **2017** – Licenciada en Ciencias de la Computación – UBA
-Tesis: "Síntesis Concurrente de Controladores definidos con objetivos Generalized Reactivity(1)"
+Tesis: ["Síntesis concurrente de controladores para juegos definidos con objetivos de Generalized Reactivity(1)"](https://bibliotecadigital.exactas.uba.ar/download/seminario/seminario_nCOM000441_Brassesco.pdf)
 Director: Nicolás D'Ippolito
 
 ### Doctorado en curso
