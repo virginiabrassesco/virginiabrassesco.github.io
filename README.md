@@ -233,7 +233,7 @@ Director: Nicolás D'Ippolito
 ## 7. Desarrollo tecnológico
 
 - **2021** – Co-creadora de **Zamba**: plataforma educativa para programación por bloques → transición a lenguaje textual
-Software libre y accesible: [https://gdeldago.github.io/zamba/zamba.html](https://gdeldago.github.io/zamba/zamba.html)
+Software libre y accesible: [https://informatica.unipe.edu.ar/recursos/zamba/](https://informatica.unipe.edu.ar/recursos/zamba/)
 
 ---
 
