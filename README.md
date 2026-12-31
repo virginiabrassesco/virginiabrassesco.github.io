@@ -147,7 +147,7 @@ Financiamiento: $200.000 para compra de kits Arduino. Fondos ejecutados en su to
 
 **Ponencias y paneles en jornadas y congresos:**
 - **2026** – Expositora en Mesa Panel: "Sistemas de inteligencia artificial generativa y educación formal. Tensiones, transformaciones y permanencias en el trabajo docente" – VI Jornadas de Tecnologías Digitales, Capitalismo y Sociedad (e-TCS, CCTS-UMAI, CONICET)
-- **2026** – Asistente – Jornadas Argentinas de Didáctica de las Ciencias de la Computación (JADICC 2026 – FCyT-UADER)
+- **2026** – Panelista – Conversatorio "Más allá de la herramienta: alfabetización en Inteligencia Artificial desde una pedagogía crítica, ética y situada" (con Echeveste y otros/as) – Jornadas Argentinas de Didáctica de las Ciencias de la Computación (JADICC 2026 – FCyT-UADER), 30 de octubre
 - **2023–2025** – Actas de conferencias (5 trabajos): JAIIO (SADIO), JADICC
 
 ### Evaluación científica
